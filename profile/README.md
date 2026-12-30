@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/OpenMZD/.github/main/profile/openmzd-mark.svg" width="76" height="76" alt="OpenMZD" />
   <h1>OpenMZD</h1>
   <p><strong>Open-source Linux platform, SDK, and infotainment OS stack for Gen-1 Mazda Connect hardware.</strong></p>
   <p>
@@ -7,18 +8,25 @@
     <a href="https://openmzd.github.io/greenlight/"><strong>Greenlight</strong></a>
     &nbsp;&middot;&nbsp;
     <a href="https://github.com/OpenMZD/cprxd"><strong>cprxd</strong></a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://github.com/orgs/OpenMZD/discussions"><strong>Discussions</strong></a>
   </p>
 </div>
 
 > [!WARNING]
 > **Active development:** `mzd-kit` and Greenlight are experimental and under active development. They are not yet ready for general public installation.
 
+| **Greenlight OS** | **Example OS** | **`mzd-boot`** | **`mzd-vm`** |
+| :---: | :---: | :---: | :---: |
+| <img src="https://openmzd.github.io/greenlight/assets/screens/home-carplay.png" alt="Greenlight OS" width="190" /> | <img src="https://openmzd.github.io/mzd-kit/assets/os-pulse.webp" alt="Pulse telemetry OS" width="190" /> | <img src="https://openmzd.github.io/greenlight/assets/screens/mzd-boot-main.png" alt="mzd-boot dual-boot menu" width="190" /> | <img src="https://openmzd.github.io/greenlight/assets/screens/mzd-vm-desktop.png" alt="mzd-vm desktop simulator" width="190" /> |
+| Wireless CarPlay OS | Example OS | Dual-boot &amp; factory restore | Desktop car simulator |
+
 ## Repositories
 
 | Repository | What it is |
 | --- | --- |
 | **[`OpenMZD/mzd-kit`](https://github.com/OpenMZD/mzd-kit)** | Reusable platform for 2014+ Gen-1 Mazda Connect hardware: mainline Linux BSP, zero-brick dual-boot (`mzd-boot`), hardware daemon (`mzdd`), C/Rust SDK, desktop simulator (`mzd-vm`), and Live-USB packager (`mzd-pack`). |
-| **[`OpenMZD/greenlight`](https://github.com/OpenMZD/greenlight)** | Flagship pure-Rust 60 fps infotainment OS built on `mzd-kit`, featuring instant wireless CarPlay, native FM/RDS & USB audio, Commander knob navigation, and byte-exact factory restore. |
+| **[`OpenMZD/greenlight`](https://github.com/OpenMZD/greenlight)** | Flagship pure-Rust 60 fps infotainment OS built on `mzd-kit`, featuring instant wireless CarPlay, native FM/RDS &amp; USB audio, Commander knob navigation, and byte-exact factory restore. |
 | **[`OpenMZD/cprxd`](https://github.com/OpenMZD/cprxd)** | Standalone, head-unit-agnostic GPL-3.0 Wireless CarPlay receiver daemon written in Rust for Linux (usable as an optional sidecar on `mzd-kit` or independently on other Linux systems). |
 
 ## Architecture
