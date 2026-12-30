@@ -30,10 +30,3 @@
 ## Contributing
 
 Every repository can be built and tested locally on macOS or Linux without car hardware using `mzd-vm` and `cprxd --sim`. Issues, hardware captures across different trims/regions, and pull requests are welcome.
-
----
-
-<sub>
-  <strong>Independent Open-Source Project (No Warranty).</strong>
-  Licensed under GNU GPL-3.0-or-later. OpenMZD is an independent community project and is not affiliated with, endorsed by, or sponsored by Mazda Motor Corporation or Apple Inc. No proprietary firmware blobs are distributed in these repositories.
-</sub>
