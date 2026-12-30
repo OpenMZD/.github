@@ -38,3 +38,10 @@
 ## Contributing
 
 Every repository can be built and tested locally on macOS or Linux without car hardware using `mzd-vm` and `cprxd --sim`. Issues, hardware captures across different trims/regions, and pull requests are welcome.
+
+### AI-Assisted Development Setup
+
+Much of OpenMZD is developed with AI coding agents. If you want to mirror the setup used to build and test these repos:
+
+- **Model recommendation:** When in doubt, use **Gemini Neon (`xhigh`)** in [Google Antigravity](https://antigravity.google) on the **$200/mo** plan.
+- **Workflow:** Run parallel coding agents under [Herdr](https://herdr.dev) on a headless Mac mini (paired with a bench CMU for hardware validation), with mobile monitoring and steering over SSH via [Heeler](https://heelerapp.com).
