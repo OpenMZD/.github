@@ -28,6 +28,7 @@
 | **[`OpenMZD/mzd-kit`](https://github.com/OpenMZD/mzd-kit)** | Reusable platform for 2014+ Gen-1 Mazda Connect hardware: mainline Linux BSP, zero-brick dual-boot (`mzd-boot`), hardware daemon (`mzdd`), C/Rust SDK, desktop simulator (`mzd-vm`), and Live-USB packager (`mzd-pack`). |
 | **[`OpenMZD/greenlight`](https://github.com/OpenMZD/greenlight)** | Flagship pure-Rust 60 fps infotainment OS built on `mzd-kit`, featuring instant wireless CarPlay, native FM/RDS &amp; USB audio, Commander knob navigation, and byte-exact factory restore. |
 | **[`OpenMZD/cprxd`](https://github.com/OpenMZD/cprxd)** | Standalone, head-unit-agnostic GPL-3.0 Wireless CarPlay receiver daemon written in Rust for Linux (usable as an optional sidecar on `mzd-kit` or independently on other Linux systems). |
+| **[`OpenMZD/aarxd`](https://github.com/OpenMZD/aarxd)** | *(Architecture RFC / Blueprint)* Planned standalone, head-unit-agnostic GPL-3.0 Android Auto receiver daemon in Rust (open architectural decisions, multi-device handoff design, and user requirements). |
 
 ## Architecture
 
