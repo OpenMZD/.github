@@ -12,6 +12,8 @@
     <a href="https://github.com/OpenMZD/cprxd"><strong>cprxd</strong></a>
     &nbsp;&middot;&nbsp;
     <a href="https://github.com/orgs/OpenMZD/discussions"><strong>Discussions</strong></a>
+    &nbsp;&middot;&nbsp;
+    <a href="https://discord.gg/kSDvCh2GH"><strong>Discord</strong></a>
   </p>
 </div>
 
